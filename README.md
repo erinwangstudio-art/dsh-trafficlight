@@ -15,7 +15,7 @@
   <img src="./images/readme-hero-v2.svg" width="100%" alt="dsh-trafficlight 功能概览：左侧列出四项核心功能，右侧展示红黄绿任务状态悬浮窗">
 </p>
 
-**任务状态灯（dsh-trafficlight）**是 DeepSeek Harness 的会话任务状态监控插件。订阅会话后，可在 macOS 悬浮窗或 DSH 侧栏查看重点项目进度，点击会话即可快速返回对应对话。
+任务状态灯（dsh-trafficlight）是 DeepSeek Harness 的会话任务状态监控插件。订阅会话后，可在 macOS 悬浮窗或 DSH 侧栏查看重点项目进度，点击会话即可快速返回对应对话。
 
 ## 界面与功能
 
