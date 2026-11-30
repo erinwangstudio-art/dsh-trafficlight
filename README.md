@@ -2,9 +2,6 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/2BingLing/dsh-market/master/assets/readme/badge-listed-zh.svg" alt="DSH Market 已收录">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/version-0.4.0--fork.8-blue" alt="版本 0.4.0-fork.8">
   <img src="https://img.shields.io/badge/DSH-0.2.2--rc.3-4b6bdb" alt="适用 DSH 0.2.2-rc.3">
   <img src="https://img.shields.io/badge/macOS-13%2B-555555?logo=apple" alt="macOS 13 及以上">
@@ -102,19 +99,6 @@ dsh plugin --profile desktop add ./dsh-trafficlight
 
 插件通过 DSH 事件获取会话状态。订阅列表与标题保存在本机 `~/.dsh/storages/dsh-trafficlight.json`；悬浮窗与 DSH 页面之间的状态同步仅通过本机服务进行。
 
- 
-
-## 反馈与问题
-
-遇到问题或有改进建议，欢迎在 [GitHub Issues](https://github.com/erinwangstudio-art/dsh-trafficlight/issues) 提交。
-
-为了帮助排查，请附上 DSH 版本、macOS 版本、复现步骤，以及相关截图。悬浮窗显示异常时，也可以说明正在使用悬浮窗、侧栏还是极简模式。
-
-## 反馈与问题
-
-遇到问题或有改进建议，欢迎在 [GitHub Issues](https://github.com/erinwangstudio-art/dsh-trafficlight/issues) 提交。
-
-为了帮助排查，请附上 DSH 版本、macOS 版本、复现步骤，以及相关截图。悬浮窗显示异常时，也可以说明正在使用悬浮窗、侧栏还是极简模式。
 
 ## 开发与工作原理
 
@@ -172,4 +156,12 @@ bash scripts/trafficlight.sh
 
 `mock-bridge.mjs` 会模拟几个会话在执行中、阻塞和完成之间切换。`trafficlight.sh` 在 Swift 源码比二进制新时会自动重新编译；日志位于 `~/.dsh/trafficlight-overlay.log`，加 `--restart` 可强制重启。
 
+
+## 反馈与问题
+
+遇到问题或有改进建议，欢迎在 [GitHub Issues](https://github.com/erinwangstudio-art/dsh-trafficlight/issues) 提交。
+
+为了帮助排查，请附上 DSH 版本、macOS 版本、复现步骤，以及相关截图。悬浮窗显示异常时，也可以说明正在使用悬浮窗、侧栏还是极简模式。
+
 ## 许可证
+[MIT](https://github.com/erinwangstudio-art/readme-craft/blob/main/LICENSE)
